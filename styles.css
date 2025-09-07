@@ -1,0 +1,224 @@
+.top-nav {
+    background-color: white;
+    overflow: hidden;
+    margin: 0;
+    letter-spacing: 4px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+body {
+    margin: 0px;
+    background-color: white;
+
+}
+
+.top-nav p {
+    float: left;
+    color: #000000;
+    padding: 8px 16px;
+    margin: 0px;
+    font-size: 20px;
+    text-align: center;
+}
+
+
+.top-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 12px 20px;
+    overflow: hidden;
+    float: right;
+
+}
+
+.top-nav ul li {
+    float: left;
+    margin: 0px 5px;
+
+}
+
+.container {
+    margin-top: -10px;
+}
+
+.me {
+    background-image: url('img\ folder/architect.jpg');
+    object-fit: fill;
+    width: 100%;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.me p {
+    color: lightgray;
+    letter-spacing: 4px;
+    font-size: 30px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    box-sizing: inherit;
+    text-align: center;
+    line-height: 1.5;
+    text-size-adjust: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+
+}
+
+.me p b {
+    background-color: rgba(0, 0, 0, 0.678);
+    text-align: center;
+    ;
+    padding: 7px 17px;
+    font-size: xx-large;
+    color: white;
+}
+
+.content {
+    max-width: 1564px;
+    padding: 8px 16px;
+    font-family: Verdana, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    left: 10%;
+
+}
+
+.project {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+    margin: 50px;
+}
+
+.project h3 {
+    letter-spacing: 3px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #d8d3d3;
+    margin: 20px 8px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    border: 5px;
+}
+
+.grid-container div {
+    margin: auto 10px;
+}
+
+.grid-container div img {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.one p {
+    color: gray;
+    border: 1px;
+    border-collapse: collapse;
+    border-color: rgb(211, 211, 211);
+    border-style: solid;
+    border-width: 100%;
+    padding: 11px 10px;
+    margin: 15px 30px;
+    
+
+
+}
+
+.one button {
+    color: #fff !important;
+    background-color: #000 !important;
+    border: none;
+    padding: 10px 16px;
+    text-align: center;
+    transition-duration: 0.3s;
+    cursor: pointer;
+    vertical-align: middle;
+    display: inline;
+    white-space: nowrap;
+    font-size: 15px;
+    border-radius: 2px;
+    margin-left: 30px;
+
+}
+
+.one button:hover {
+    color: #000 !important;
+    background-color: #1f1d1d0c !important;
+
+}
+
+.map {
+    margin: 50px 30px;
+}
+
+.map img {
+    size: 100px;
+    width: 100%;
+}
+
+.team {
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+}
+
+.N1 {
+    float: left;
+    width: 23%;
+    margin: auto 10px;
+}
+
+.N1 img {
+    size: 100px;
+    width: 100%;
+    filter: grayscale(0.7);
+
+}
+
+.N1 div h3 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 400;
+    margin: 10px 0;
+}
+
+.N1 div h5 {
+    font-size: 18px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.N1 div p {
+    font-size: 16px;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+}
+
+.N1 div button {
+    color: #000 !important;
+    background-color: #f1f1f1 !important;
+    border: none;
+    padding: 10px 130px;
+    text-align: center;
+    cursor: pointer;
+    vertical-align: middle;
+    border-radius: 2px;
+    font-size: 15px;
+    transition-duration: 0.3s;
+}
+
+.N1 button:hover {
+    background-color: lightgray !important;
+}
